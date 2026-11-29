@@ -1,17 +1,17 @@
 {
   "schema": "hadith-bank-discovery-v1",
-  "record_pages": 41290,
+  "record_pages": 41314,
   "shared_reader_occurrences": 73789,
   "index_pages": 1497,
-  "indexable_pages": 42787,
-  "generated_files": 43483,
-  "generated_bytes": 500959348,
-  "site_bytes": 932989339,
-  "source_records_sha256": "ba63c657cd7c2d75e84bc1e05355f5e8263227bea416987dd1eb7361bf985bf3",
+  "indexable_pages": 42811,
+  "generated_files": 43508,
+  "generated_bytes": 501150725,
+  "site_bytes": 933269850,
+  "source_records_sha256": "66599f110d75e6520c6b2b57495bd3953965b86e2fdf5f9958e2cc6bfd350ec0",
   "source_texts_unchanged": true,
   "independent_qc_performed": false,
-  "static_record_pages_dom_verified": 41290,
-  "static_record_body_bytes_saved": 7988887,
+  "static_record_pages_dom_verified": 41314,
+  "static_record_body_bytes_saved": 7991097,
   "complete_source_views": {
     "provider_occurrences": 36464,
     "original_source_pages": 238,
@@ -22,24 +22,24 @@
     "included_in_narration_search": false
   },
   "shared_translation_provenance": {
-    "shared_metadata_pages": 84,
-    "actual_inline_provenance_bytes_saved": 19954572,
-    "actual_shared_metadata_asset_bytes": 269081,
-    "actual_net_shared_provenance_bytes_saved": 19685491
+    "shared_metadata_pages": 85,
+    "actual_inline_provenance_bytes_saved": 19971182,
+    "actual_shared_metadata_asset_bytes": 272451,
+    "actual_net_shared_provenance_bytes_saved": 19698731
   },
   "languages": {
     "ar": 32267,
-    "bn": 110,
+    "bn": 119,
     "bs": 3,
     "de": 3,
     "en": 3684,
     "fa": 14382,
     "fil": 2354,
-    "hi": 33165,
+    "hi": 33177,
     "ja": 3520,
     "ms": 147,
     "pt": 8,
-    "ur": 266,
+    "ur": 269,
     "uz": 9780,
     "vi": 4555,
     "zh-CN": 10835
@@ -48,13 +48,13 @@
   "book_language_count": 137,
   "edition_count": 273,
   "sitemap_count": 2,
-  "sitemap_url_count": 42788,
+  "sitemap_url_count": 42812,
   "sitemap": "https://blaghtayt-alt.github.io/Hadith-Bank/sitemap.xml",
   "sitemap_original_xml_sha256": [
-    "095ef7dad99f60d7482a103dc1d4f76487097f27043f200f70e6357a1c1a6710",
-    "fc45ccbec397bb0dfdc0a63a22065b07974ce90cb4973c3bf06b02328d9541a7"
+    "4dca6c20d25f0e3143f8ef9316d32339653194b63c5b10169d8a164e775bd45d",
+    "77695286ac87833d49a072bcc19edb520b1460e9c402a7492a3d9ce0f30be51d"
   ],
-  "sitemap_uncompressed_bytes": 6002786,
-  "sitemap_stored_bytes": 658740,
-  "sitemap_lossless_bytes_saved": 5344046
+  "sitemap_uncompressed_bytes": 6006575,
+  "sitemap_stored_bytes": 659143,
+  "sitemap_lossless_bytes_saved": 5347432
 }
