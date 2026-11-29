@@ -1,17 +1,17 @@
 {
   "schema": "hadith-bank-discovery-v1",
-  "record_pages": 41410,
+  "record_pages": 41434,
   "shared_reader_occurrences": 73789,
   "index_pages": 1497,
-  "indexable_pages": 42907,
-  "generated_files": 43604,
-  "generated_bytes": 501881735,
-  "site_bytes": 934327010,
-  "source_records_sha256": "d34e8cfb27ac16323687fed3badea1daf1a0af60503f51be7582c9393ba1540b",
+  "indexable_pages": 42931,
+  "generated_files": 43628,
+  "generated_bytes": 502064271,
+  "site_bytes": 934590156,
+  "source_records_sha256": "9990761328041e134e18a1a699d98707db01dd294f0579b657267df0071de92a",
   "source_texts_unchanged": true,
   "independent_qc_performed": false,
-  "static_record_pages_dom_verified": 41410,
-  "static_record_body_bytes_saved": 7999956,
+  "static_record_pages_dom_verified": 41434,
+  "static_record_body_bytes_saved": 8002099,
   "complete_source_views": {
     "provider_occurrences": 36464,
     "original_source_pages": 238,
@@ -23,23 +23,23 @@
   },
   "shared_translation_provenance": {
     "shared_metadata_pages": 85,
-    "actual_inline_provenance_bytes_saved": 20030976,
+    "actual_inline_provenance_bytes_saved": 20046186,
     "actual_shared_metadata_asset_bytes": 272451,
-    "actual_net_shared_provenance_bytes_saved": 19758525
+    "actual_net_shared_provenance_bytes_saved": 19773735
   },
   "languages": {
     "ar": 32267,
-    "bn": 145,
+    "bn": 151,
     "bs": 3,
     "de": 3,
     "en": 3684,
     "fa": 14382,
     "fil": 2354,
-    "hi": 33224,
+    "hi": 33236,
     "ja": 3520,
     "ms": 147,
     "pt": 8,
-    "ur": 292,
+    "ur": 298,
     "uz": 9780,
     "vi": 4555,
     "zh-CN": 10835
@@ -48,13 +48,13 @@
   "book_language_count": 137,
   "edition_count": 273,
   "sitemap_count": 2,
-  "sitemap_url_count": 42908,
+  "sitemap_url_count": 42932,
   "sitemap": "https://blaghtayt-alt.github.io/Hadith-Bank/sitemap.xml",
   "sitemap_original_xml_sha256": [
-    "b3d2d4f9dd96ad9687ed1a5eeb0e8aeb88b7d1e975f5a30a02a227489705d859",
-    "d602ca36a17e4bbfa5a2c810ab8ff89061f5b72b8cb4773021982505d73be80b"
+    "29fb860565aab96d24bbc07870d5799edd0085beb5f1e4d12cb8e425b2534468",
+    "9dca9a42053d633a51c01d287a4a098a2c3b3db4f4ba0863a9431c88d41784f7"
   ],
-  "sitemap_uncompressed_bytes": 6021705,
-  "sitemap_stored_bytes": 660783,
-  "sitemap_lossless_bytes_saved": 5360922
+  "sitemap_uncompressed_bytes": 6025497,
+  "sitemap_stored_bytes": 661155,
+  "sitemap_lossless_bytes_saved": 5364342
 }
